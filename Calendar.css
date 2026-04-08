@@ -1,0 +1,116 @@
+.calendar-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.weekday-row {
+  margin-bottom: 8px;
+}
+
+.weekday-cell {
+  font-weight: 700;
+  text-align: center;
+}
+
+.calendar-day {
+  padding: 12px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  height: 100px;
+  position: relative;
+  transition: 0.2s;
+}
+
+.calendar-day:hover {
+  background: #f3f3f3;
+}
+
+.calendar-day.is-empty {
+  cursor: default;
+  background: #fafafa;
+  border-style: dashed;
+}
+
+.event-box {
+  background: #4f46e5;
+  color: white;
+  padding: 3px;
+  margin-top: 5px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.event-more {
+  background: #6b7280;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-card {
+  width: min(92vw, 420px);
+  background: white;
+  color: black;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.modal-date {
+  font-size: 14px;
+  color: #4b5563;
+  margin-top: 4px;
+  margin-bottom: 10px;
+}
+
+.modal-input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn {
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
